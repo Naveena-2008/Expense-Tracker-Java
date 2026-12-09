@@ -35,7 +35,7 @@ Java JDK 17 or above
 Git
 1. Clone the repository
 bash
-git clone https://github.com/YOUR_USERNAME/expense-tracker.git
+git clone https://github.com/Naveena-2008/expense-tracker.git
 
 2. Open the project directory
 bash
@@ -85,8 +85,6 @@ Expense visualization charts
 PDF report generation
 JUnit testing
 👨‍💻 Author
-
-YOUR NAME
 NAVEENA R
 GitHub: @Naveena-2008
 
